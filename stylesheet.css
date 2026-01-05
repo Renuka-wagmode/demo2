@@ -1,0 +1,224 @@
+*{
+    margin: 0px;
+    font-family:arial;
+    border:border-box;
+  
+}
+
+ .navbar{
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+ }
+
+.img{
+    background-image: url(amzon.png);
+    background-size: cover;
+   height: 50px;
+   width: 100px;
+}
+.outerimg{
+ height: 50px;
+ width: 100px;
+
+}
+.border{
+    border: 2px solid transparent 
+}
+.border:hover{
+    border: 2px solid wheat;
+}
+.addfirst{
+
+    color:#cccc;
+    font-size: 0.85rem;
+    margin-left:15px;
+
+}
+.addsec{
+    font-size:1rem;
+    margin-left: 3px;
+   
+}
+.addicon{
+
+  display: flex;
+}
+.search{
+    display: flex;
+    background-color: pink; 
+    height: 35px;
+    width: 580px;
+    border-radius: 4px;
+    justify-content: space-evenly;
+    border: none;
+    
+
+}
+.search:hover{
+    border: 2px solid orange;
+}
+.select{
+    border-top-left-radius: 4px;
+    background-color: #f3f3f3;
+    width: 50px;
+    border-top-right-radius: 4px;
+    border: none;
+}
+.input{
+    width: 100%;
+    text-align: center;
+    font-size: 0.9rem;
+    border: none;
+}
+.icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    background-color: orange;
+    border-top-right-radius:4px ;
+    border-bottom-right-radius: 4px;
+    color: black;
+} 
+span{
+    font-size: 0.7rem;
+}
+.account{
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.cart i{
+    font-size: 25px;
+  
+}
+
+.cart{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.logos p{
+    display: inline;
+    margin-left: 20px;
+
+}
+.logos{
+    width: 70%;
+    font-size: 0.85rem;
+}
+.deals{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.hero{
+    background-size: cover;
+    background-image: url(image2.jpg);
+    height: 350px;
+    display: flex;
+     justify-content: center;
+     align-items: flex-end;  
+}
+.hmsg{
+    
+   background-color: white;
+   color: back;
+   justify-content: center;
+   display: flex;
+   align-items: center;
+   height: 40px;
+   font-size: 0.85rems;
+   width: 80%;
+   margin-bottom: 20px;
+
+}
+.hmsg a{
+
+color: #007185    ;
+}
+.box{
+  height: 400px;
+  width: 23%;
+  /* border: 2px solid black; */
+
+background-color: white;
+color: black;
+margin-top: 12px;
+
+
+}
+.renuka{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:antiquewhite;
+}
+.boximg{
+    height: 75%;
+    width:90%;
+    background-size: cover;
+    background-image:url(socity.jpg);
+    text-align: center;
+    margin-left: 16px;
+    margin-top: 10px;
+    margin-bottom: 8%;
+}
+.boximg2{
+    height: 75%;
+    width:90%;
+    background-size: cover;
+    background-image:url(kitchen.jpg);
+    text-align: center;
+    margin-left: 16px;
+    margin-top: 10px;
+    margin-bottom: 8%;
+
+}
+
+.boximg3{
+    height: 75%;
+    width:90%;
+    background-size: cover;
+    background-image:url(Toys.jpg);
+    text-align: center;
+    margin-left: 16px;
+   margin-bottom: 8%;
+    margin-top: 10%;
+}
+
+.boximg4{
+    height: 76%;
+    width:90%;
+    background-size: cover;
+    background-image:url(bed.jpg);
+    text-align: center;
+    margin-left:16px;
+    margin-right: 20px;
+    margin-bottom: 7%;
+    margin-top: 10%;
+  
+}
+
+    .renuka h2{
+          margin-left: 1rem;
+          margin-right: 1rem; 
+      
+    }
+    .renuka p{
+      color: blue
+    }
+    a{
+        text-decoration: none;
+    }
